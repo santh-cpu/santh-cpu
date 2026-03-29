@@ -1,7 +1,5 @@
 # hey, i'm srisanth.
 
-[gmail](mailto:srisanth.p.a@gmail.com)
-
 i write code that sits close to the metal. systems programmer by nature —
 if it involves memory, hardware, or the kernel, i'm probably interested.
 
@@ -29,3 +27,4 @@ but worth digging through.
 ---
 
 > *building things that most people don't bother to understand.*
+[gmail](mailto:srisanth.p.a@gmail.com)
