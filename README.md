@@ -1,7 +1,6 @@
 # hey, i'm srisanth.
 
-i write code that sits close to the metal. systems programmer by nature —
-if it involves memory, hardware, or the kernel, i'm probably interested.
+i write code that sits close to the metal. systems programmer. if it involves memory, hardware, or the kernel, i'm prolly interested.
 
 ---
 
